@@ -5,6 +5,11 @@ import Header from "./components/Header";
 import Sidebar from "./components/Sidebar.jsx";
 import SelectedProjectById from "./components/SelectedProjectById.jsx";
 
+function handleLog() {
+  console.log("Bu mening Loyiham");
+}
+handleLog();
+
 function App() {
   const [projectsData, setProjectsData] = useState({
     projects: [],
