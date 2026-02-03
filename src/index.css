@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@layer utilities {
+  .scrollbar-thin-custom {
+    scrollbar-width: thin;
+    scrollbar-color: transparent transparent;
+  }
+}
